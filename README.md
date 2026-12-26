@@ -1,16 +1,26 @@
-# Social Distance Violation Detection System (YOLO)
+# Social Distance Violation Detection System (YOLOv3 + OpenCV)
 
-Real-time social distancing and crowd proximity monitoring using YOLO person & face detection (`YOLO_face_people.py`, `working_facerecord.py`).
+Real-time crowd proximity monitoring system combining **YOLOv3** person detection, **Haar Cascade** face detection, and pairwise Euclidean centroid distance checks (`scipy.spatial.distance`) to flag social-distancing violations.
 
-## Key Features
-- Detects people in live video streams and computes pairwise pixel/spatial distances to flag violations.
-- Sample output visualization included in `yolo_project.png`.
+![Sample Output](./yolo_project.png)
 
-## Quick Start
+## Project Structure
+```
+Social-Distance-Violation-System/
+├── YOLO_face_people.py     # YOLOv3 person + Haar face detection pipeline
+├── working_facerecord.py   # NMS-filtered person detection & pairwise distance alerts
+└── yolo_project.png        # Sample detection output
+```
+
+## Tech Stack
+Python · OpenCV DNN (YOLOv3) · SciPy · NumPy · `imutils`
+
+## Installation & Usage
 ```bash
 git clone https://github.com/Abdul-Insighht/Social-Distance-Violation-System.git
 cd Social-Distance-Violation-System
-python YOLO_face_people.py
+pip install opencv-python numpy scipy imutils
+python working_facerecord.py
 ```
 
 ## Author
