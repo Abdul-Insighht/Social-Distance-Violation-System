@@ -1,87 +1,17 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Social%20Distance%20Violation%20System&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
-</div>
+# Social Distance Violation Detection System (YOLO)
 
-# Social-Distance-Violation-System
+Real-time social distancing and crowd proximity monitoring using YOLO person & face detection (`YOLO_face_people.py`, `working_facerecord.py`).
 
-Social distance violation monitoring system using YOLO object detection with bird's eye view perspective transformation.
+## Key Features
+- Detects people in live video streams and computes pairwise pixel/spatial distances to flag violations.
+- Sample output visualization included in `yolo_project.png`.
 
----
-
-## Project Status: ✅ COMPLETE & READY FOR DEPLOYMENT
-
-![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/Social-Distance-Violation-System?style=social)
-![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/Social-Distance-Violation-System?style=social)
-
----
-
-## 🛠️ Tech Stack
-
-```
-Python, YOLO, OpenCV, NumPy
-```
-
----
-
-## 🚀 Getting Started
-
-1. **Clone the repository**
+## Quick Start
 ```bash
 git clone https://github.com/Abdul-Insighht/Social-Distance-Violation-System.git
 cd Social-Distance-Violation-System
+python YOLO_face_people.py
 ```
 
-2. **Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-3. **Run the project**
-```bash
-python main.py
-```
-
----
-
-## ⭐ Quick Links
-
-⭐ [Star this repo](https://github.com/Abdul-Insighht/Social-Distance-Violation-System) • 🐛 [Report Bug](https://github.com/Abdul-Insighht/Social-Distance-Violation-System/issues) • 💡 [Request Feature](https://github.com/Abdul-Insighht/Social-Distance-Violation-System/issues)
-
----
-
-Made with ❤️ using Python & AI Technologies — Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
-
----
-
-## 👤 Author
-
-<table>
-<tr>
-<td>
-
-**Hafiz Abdul Rehman**  
-[Abdul-Insighht](https://github.com/Abdul-Insighht) · he/him  
-**Data Science Specialist | AI Agent & Agentic AI Developer**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-</div>
-
-<div align="center">
-  <sub>⭐️ From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> — Passionate about AI, ML, and solving real-world problems</sub>
-</div>
+## Author
+**Hafiz Abdul Rehman** — [GitHub](https://github.com/Abdul-Insighht) · [LinkedIn](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
